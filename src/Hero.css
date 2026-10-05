@@ -1,0 +1,19 @@
+.hero-section{
+   margin-top: 10%; 
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+}
+.name{
+    color: black;
+    font-family: "Poppins", sans-serif;
+    font-size: 50px;
+    padding: 0px;
+    margin: opx;
+}
+.role{
+    font-size: 35px;
+    padding: 0%;
+    margin: 0%;
+}

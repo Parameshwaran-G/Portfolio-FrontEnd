@@ -1,0 +1,16 @@
+.nav-bar{
+    display: flex;
+    justify-content: space-around;
+}
+.nav-link{
+    text-decoration: none;
+    color: white;
+    background-color: rgb(90, 154, 250);
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.nav-link:hover{
+    color: grey;
+    text-decoration: underline;
+}
