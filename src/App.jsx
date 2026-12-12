@@ -1,13 +1,16 @@
-import NavBar from './NavBar.jsx'
-import Hero from './Hero.jsx'
-import Technologies from './Technologies.jsx'
+import Header from './Header'
+import Technologies from './Technologies'
+import Projects from './Projects'
+import './App.css'
 
-function App(){
+function App() {
   return (
     <>
-      <NavBar/>
-      <Hero/>
-      <Technologies/>
+      <Header/>
+      <div className='body'>
+        <Technologies/>
+        <Projects />
+      </div>
     </>
   )
 }

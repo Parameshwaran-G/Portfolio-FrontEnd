@@ -1,0 +1,14 @@
+.boundary{
+    background-color: white;
+    height: 40%;
+    width: 20%;
+    border: 1px solid transparent;
+    border-radius: 5%;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    text-align: center;
+}
+
+.heading{
+    margin-top: 2%;
+    margin-bottom: 3%;
+}
