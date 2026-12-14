@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600;700&family=Poppins:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+.main-container{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: center;
+    align-items: center;
+}
+
+.info-section{
+    background-color: rgba(255,255,255,0.2);
+    height: 80%;
+    width: 80%;
+    border: 1px solid transparent;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    backdrop-filter: blur(12px);
+}
+
+.intro-section{
+    background-color: rgba(255,255,255,0.2);
+    height: 80%;
+    width: 80%;
+    border: 1px solid transparent;
+    border-radius: 15px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    backdrop-filter: blur(12px);
+}
+
+.my-image{
+    border: 1px solid white;
+    border-radius: 50%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    background-color: transparent;
+    background-color: rgb(128, 198, 219);
+}
+
+.my-name{
+    font-family:'Roboto Slab', Courier, serif;
+    color: black;
+    border: 2px solid transparent;
+}
+
+.line{
+    height: 2px;
+    width: 70%;
+    background-color: rgb(128, 185, 211);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.qualification{
+    color: black;
+    font-family:'Poppins', Courier, serif;
+    margin-bottom: 10px;
+}
+
+.college{
+    color: black;
+    font-family:'Poppins', Courier, serif;
+    margin-bottom: 10px;
+}
+
+.role{
+    font-family:'Poppins', Courier, serif;
+    color: black;
+}
+
+.greetings{
+    color: black;
+    font-family:'Poppins', Courier, serif;
+    margin-top: 15px;
+    margin-left: 16px;
+}
+
+.line-1{
+    height: 2px;
+    margin-left: 13px;
+    width: 20%;
+    background-color: rgb(20, 189, 180);
+}
+
+.introduction{
+    color: black;
+    padding: 15px;
+    font-family:'Courier New', Courier, monospace;
+}
+
+.qualification-section{
+    display: grid;
+    grid-template-columns: 10% 80%;   
+    margin-top: 2%;
+    margin-left: 15%;
+    text-align: justify;
+}

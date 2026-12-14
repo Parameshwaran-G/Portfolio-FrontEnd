@@ -1,16 +1,10 @@
-import Header from './Header'
-import Technologies from './Technologies'
-import Projects from './Projects'
 import './App.css'
+import Hero from './components/Hero'
 
 function App() {
   return (
     <>
-      <Header/>
-      <div className='body'>
-        <Technologies/>
-        <Projects />
-      </div>
+      <Hero/>
     </>
   )
 }
